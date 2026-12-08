@@ -2,41 +2,71 @@
   <img src="https://sarkarsab.xyz/hub_banner.php" alt="Ratul's Digital Hub" width="100%"/>
 </p>
 
-# 💫 About Me:
-# Hi, I'm Ratul! 👋
+<div align="center">
 
-💻 **ICT & Digital Health Professional** | 🌐 Network Engineer | 🚀 Tech Enthusiast
+# Hi, I'm Shamsudduha Sarkar Ratul 👋
 
-I'm passionate about building technology-driven solutions, digital healthcare, IT infrastructure, and software development.
+**ICT Manager @ CMED Health · Healthcare IT · Network & Systems Engineering**
 
-- 🏥 Working on **OpenMRS+ & Digital Health Innovation**
-- 🌐 Experienced in Network & Server Administration
-- 🛠️ Exploring Python, Flutter & Automation
-- 💡 Always learning, building, and improving.
+Building reliable infrastructure for healthcare, and apps people use every day.
 
-### Tech & Tools
-`MikroTik` `Cisco` `OpenMRS+` `Linux` `Windows Server` `Python` `PHP` `Flutter` `MySQL` `Git`
+[![Website](https://img.shields.io/badge/Website-sarkarsab.xyz-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sarkarsab.xyz/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shamsudduha-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shamsudduha)
+[![YouTube](https://img.shields.io/badge/YouTube-@sarkarsabTech-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@sarkarsabTech)
 
-📍 Bangladesh 🇧🇩
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://facebook.com/ratulhasanbd15)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/ratulhasanbd15)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/shamsudduha_sr)
 
-**"Passionate about technology. Driven by innovation. Always learning."**
-
-🔗 GitHub: [@shamsudduha-ratul](https://github.com/shamsudduha-ratul)<br>"Passionate about digital health, learning every day, and working to make systems better."
-
-
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/ratulhasanbd15) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ratulhasanbd15) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shamsudduha) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/shamsudduha_sr) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@sarkarsabTech)
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=shamsudduha-ratul&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=shamsudduha-ratul&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=shamsudduha-ratul&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=shamsudduha-ratul&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=shamsudduha-ratul&icon=0&color=0)](https://visitcount.itsvg.in)
+
+## 🧭 What I do
+
+- 🏥 **Healthcare IT**: running and supporting digital health systems, including **OpenMRS**-based platforms
+- 🌐 **Networking & infrastructure**: MikroTik and Cisco networks, multi-site connectivity, remote monitoring and support
+- 🖥️ **Systems administration**: Linux and Windows Server environments, databases, backups and uptime
+- 📱 **App development**: Flutter apps and small web tools, built in my own time
+- ✍️ **Content**: tech and creative work in Bengali and English under **Thoughts by SHAMS**
+
+## 🛠️ Core stack
+
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-049fd9?style=flat-square&logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## 🚀 Projects
+
+| Project | What it is |
+|---|---|
+| [**Daily Zikir**](https://play.google.com/store/apps/details?id=com.sarkarsab.daily_zikir) ([app](https://github.com/shamsudduha-ratul/daily_zikir_reminder) · [admin](https://github.com/shamsudduha-ratul/zikir-admin)) | A Flutter app for daily zikir reminders, live on Google Play, with its own admin panel |
+| [**R Snake**](https://github.com/shamsudduha-ratul/r-snake) | A modern remake of the classic Nokia Snake game, built in HTML |
+| [**Digital Hub**](https://sarkarsab.xyz/) | My personal site for projects, tools and writing |
+
+## 📈 Activity
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=shamsudduha-ratul&show_icons=true&theme=dark&hide_border=true&include_all_commits=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shamsudduha-ratul&theme=dark&hide_border=true&layout=compact)
+
+</div>
+
+## 🤝 Let's connect
+
+I'm always open to talking about healthcare IT, network infrastructure, and building useful things.
+Reach me on [LinkedIn](https://linkedin.com/in/shamsudduha) or through [sarkarsab.xyz](https://sarkarsab.xyz/).
+
+<div align="center">
+
+📍 Dhaka, Bangladesh 🇧🇩 · *Always learning, always improving systems.*
+
+</div>
